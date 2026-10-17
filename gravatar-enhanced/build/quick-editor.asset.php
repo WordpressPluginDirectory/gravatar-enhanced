@@ -1,4 +1,9 @@
 <?php
 
 // phpcs:ignore
-return array('dependencies' => array(), 'version' => 'ef256eda52c83ac0c55a');
+return array(
+	'dependencies' => array(
+		
+	),
+	'version' => 'd6a68351de5e28781359'
+);
